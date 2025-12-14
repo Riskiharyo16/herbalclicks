@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HerbaClick - Konsultasi & Toko Obat Tradisional</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Animated Background -->
+<div class="bg-decoration">
+  <div class="leaf leaf1">🌿</div>
+  <div class="leaf leaf2">🍃</div>
+  <div class="leaf leaf3">🌱</div>
+</div>
+
+<header>
+  <div class="logo-area">
+    <img src="images/logoherbaclick.png" alt="Logo HerbaClick" class="logo-img">
+    <h1>HerbaClick</h1>
+  </div>
+
+  <nav>
+    <a href="#home">🏠 Home</a>
+    <a href="#toko">🛍️ Toko</a>
+    <a href="#chat">💬 Chat</a>
+
+    <div class="profile" id="profileMenu">
+      <div class="profile-icon">
+        <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" alt="User">
+        Username
+      </div>
+      <div class="dropdown" id="dropdownMenu">
+        <a href="#">👤 Profil Saya</a>
+        <a href="#" style="color:#e53e3e;">🚪 Logout</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h2>Halo, User! 👋</h2>
+    <p>
+      Selamat datang di <b>HerbaClick</b> — platform konsultasi herbal dan
+      toko produk alami terpercaya untuk kesehatan Anda.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#chat" class="btn-primary">💬 Mulai Konsultasi</a>
+      <a href="#toko" class="btn-secondary">🛒 Kunjungi Toko</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stat-card">
+    <h3>5000+</h3>
+    <p>Pengguna Aktif</p>
+  </div>
+  <div class="stat-card">
+    <h3>10K+</h3>
+    <p>Konsultasi Selesai</p>
+  </div>
+  <div class="stat-card">
+    <h3>50+</h3>
+    <p>Produk Herbal</p>
+  </div>
+  <div class="stat-card">
+    <h3>4.9</h3>
+    <p>Rating Kepuasan</p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <h3>Mengapa Memilih HerbaClick?</h3>
+  <p class="subtitle">Solusi kesehatan alami terpercaya di ujung jari Anda</p>
+
+  <div class="grid">
+    <div class="card">
+      <h4>🌱 Konsultasi Instan</h4>
+      <p>Konsultasi langsung dengan ahli herbal tanpa antri.</p>
+    </div>
+
+    <div class="card">
+      <h4>🛍️ Belanja Aman</h4>
+      <p>Produk herbal terjamin dan terpercaya.</p>
+    </div>
+
+    <div class="card">
+      <h4>📦 Pengiriman Cepat</h4>
+      <p>Pesanan dikirim langsung dari mitra terdekat.</p>
+    </div>
+
+    <div class="card">
+      <h4>🎓 Edukasi Herbal</h4>
+      <p>Artikel dan video kesehatan tradisional.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 HerbaClick • Sehat alamimu ada di genggamanmu 🌱</p>
+</footer>
+
+<script>
+  const profileMenu = document.getElementById('profileMenu');
+  const dropdown = document.getElementById('dropdownMenu');
+
+  profileMenu.addEventListener('click', (e) => {
+    e.stopPropagation();
+    dropdown.style.display =
+      dropdown.style.display === 'block' ? 'none' : 'block';
+  });
+
+  document.addEventListener('click', () => {
+    dropdown.style.display = 'none';
+  });
+</script>
+
+</body>
+</html>
